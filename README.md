@@ -55,26 +55,6 @@ Every solution represents a step forward in my learning journey.
 
 *Topics will be updated as I progress.*
 
-## 📂 Repository Structure
-
-```text
-LeetCode-Solutions/
-│
-├── Arrays/
-├── Strings/
-├── Binary-Search/
-├── Sorting/
-├── Recursion/
-├── Linked-List/
-├── Stack/
-├── Queue/
-├── Trees/
-│
-└── README.md
-```
-
-Solutions are organised topic-wise to make navigation easier.
-
 ## 📈 My Goals
 
 - [ ] Build strong DSA fundamentals.
