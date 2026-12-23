@@ -1,7 +1,6 @@
 # 💻 LeetCode Solutions
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-DSA%20Journey-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
   <img src="https://img.shields.io/badge/Language-Java-blue?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Status-Consistently%20Learning-success?style=for-the-badge" />
 </p>
@@ -67,9 +66,6 @@ Every solution represents a step forward in my learning journey.
 ## 🔗 Connect With Me
 
 <p align="center">
-  <a href="https://leetcode.com/u/dhruvsingla24/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
   <a href="https://github.com/dhruvsingla24">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
